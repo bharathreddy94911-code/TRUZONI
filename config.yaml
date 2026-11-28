@@ -1,0 +1,25 @@
+lookback_days: 10          # social + news window
+price_history_days: 90     # for support/resistance and price features
+max_posts_per_source: 1500 # cap per ticker per source (Naver boards are very active)
+
+exchanges:
+  HKEX:
+    timezone: Asia/Hong_Kong
+    sources: [lihkg, telegram, aastocks]
+    telegram_channels: [KBAsia, GMBXAU, faststocknews]  # Asia desks that cover HK names
+    assets:
+      - {ticker: "0700.HK", name: "Tencent Holdings", keywords: ["騰訊", "腾讯", "Tencent", "텐센트", "00700"]}
+      - {ticker: "9988.HK", name: "Alibaba Group", keywords: ["阿里巴巴", "阿里", "Alibaba", "알리바바", "09988"]}
+      - {ticker: "3690.HK", name: "Meituan", keywords: ["美團", "美团", "Meituan", "메이투안", "03690"]}
+      - {ticker: "1810.HK", name: "Xiaomi", keywords: ["小米", "Xiaomi", "샤오미", "01810"]}
+      - {ticker: "0005.HK", name: "HSBC Holdings", keywords: ["匯豐", "汇丰", "HSBC", "홍콩상하이은행", "00005"]}
+  KRX:
+    timezone: Asia/Seoul
+    sources: [naver, telegram]
+    telegram_channels: [faststocknews, stock_messenger, eqmirae]
+    assets:
+      - {ticker: "005930.KS", code: "005930", name: "Samsung Electronics", keywords: ["삼성전자", "삼전"]}
+      - {ticker: "000660.KS", code: "000660", name: "SK hynix", keywords: ["SK하이닉스", "하이닉스"]}
+      - {ticker: "035420.KS", code: "035420", name: "NAVER", keywords: ["네이버", "NAVER"]}
+      - {ticker: "005380.KS", code: "005380", name: "Hyundai Motor", keywords: ["현대차", "현대자동차"]}
+      - {ticker: "035720.KS", code: "035720", name: "Kakao", keywords: ["카카오"]}

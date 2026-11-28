@@ -1,0 +1,21 @@
+2026-11-28 10:53:04,716 WARNING Running in direct mode (no Apify)
+2026-11-28 10:53:14,375 WARNING LIHKG returned 429 directly (Cloudflare); use Apify proxy
+2026-11-28 10:53:17,874 WARNING LIHKG returned 429 directly (Cloudflare); use Apify proxy
+2026-11-28 10:53:21,475 WARNING LIHKG returned 429 directly (Cloudflare); use Apify proxy
+2026-11-28 10:56:25,617 INFO posts: 15904
+2026-11-28 10:56:25,837 WARNING EXA_API_KEY not set: news sentiment skipped
+exchange    ticker      price  mentions  sentiment direction  pred_close                                     position
+    HKEX   9988.HK      88.30         4      0.372   BULLISH       84.53          FLAT (signals disagree or too weak)
+    HKEX   0700.HK     352.00         3     -0.275   BEARISH      341.24            SHORT, stop 430.40, target 343.27
+    HKEX   1810.HK      27.80         1     -1.000   BEARISH       26.84              SHORT, stop 28.22, target 26.75
+    HKEX   3690.HK      67.85         0      0.000   NEUTRAL       65.40          FLAT (signals disagree or too weak)
+    HKEX   0005.HK     129.90         0      0.000   NEUTRAL      127.25          FLAT (signals disagree or too weak)
+     KRX 035420.KS  163400.00      3798      0.060   BULLISH   161467.17          FLAT (signals disagree or too weak)
+     KRX 005930.KS  179100.00      3773      0.068   BULLISH   181782.44     LONG, stop 169,000.00, target 183,000.00
+     KRX 000660.KS 1110000.00      3766      0.109   BULLISH  1124356.09 LONG, stop 1,092,000.00, target 1,139,333.33
+     KRX 005380.KS  269000.00      3398      0.057   BULLISH   270799.97     LONG, stop 267,500.00, target 273,500.00
+     KRX 035720.KS   31050.00      1161      0.040   NEUTRAL    30744.70          FLAT (signals disagree or too weak)
+     model  oos_rows  MAPE_%  directional_acc_%
+     naive        50   3.188                NaN
+price_only        50   3.478               50.0
+ sentiment        50   3.720               48.0

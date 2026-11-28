@@ -1,0 +1,4 @@
+model,oos_rows,MAPE_%,directional_acc_%
+naive,50,3.188,
+price_only,50,3.185,52.0
+sentiment,50,3.185,46.0
